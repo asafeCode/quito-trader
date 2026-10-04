@@ -139,7 +139,45 @@
   }
 
   .btn-curso {
-    @apply mx-auto inline-flex w-full max-w-none items-center gap-3 rounded-[1.05rem] border border-line/80 bg-[rgba(5,8,16,0.72)] px-3.5 py-2 text-left text-ink shadow-[0_20px_52px_-34px_rgba(255,184,0,0.6)] backdrop-blur-md transition-all duration-300 hover:border-[#FFB800]/70 hover:bg-[#FFB800]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB800] focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-3.5 sm:px-4 sm:py-2.5 lg:mx-0 lg:min-w-0 lg:rounded-[1.7rem] lg:px-5 lg:py-3.5;
+    @apply relative isolate mx-auto lg:mx-0 inline-flex w-full max-w-none items-center gap-3 overflow-hidden rounded-[1.05rem] border border-[#FFE08A]/70 bg-gradient-to-r from-[#C98A00] via-[#FFB800] to-[#FFD45A] px-3.5 py-2 text-left text-white transition-all duration-300 hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB800] focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-3.5 sm:w-full sm:max-w-none sm:rounded-[1.05rem] sm:px-4 sm:py-2.5 lg:w-full lg:min-w-0 lg:max-w-none lg:rounded-[1.7rem] lg:px-5 lg:py-3.5;
+    --cta-glow: 255, 184, 0;
+    --cta-edge: 255, 224, 138;
+    box-shadow:
+      0 0 0 1px rgba(var(--cta-edge), 0.45),
+      0 18px 56px -20px rgba(var(--cta-glow), 0.95);
+    animation: cta-pulse 2.6s ease-in-out infinite;
+  }
+
+  .btn-curso::after,
+  .btn-stockity::after {
+    content: "";
+    @apply pointer-events-none absolute inset-y-0 z-[1] w-1/3;
+    left: -40%;
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.42) 50%,
+      transparent 100%
+    );
+    animation: telegram-shine 3.8s ease-in-out infinite;
+  }
+
+  .btn-stockity {
+    --cta-glow: 31, 123, 255;
+    animation: cta-pulse 2.6s ease-in-out infinite;
+  }
+
+  @keyframes cta-pulse {
+    0%, 100% {
+      box-shadow:
+        0 0 0 0 rgba(var(--cta-glow), 0.55),
+        0 18px 56px -20px rgba(var(--cta-glow), 0.95);
+    }
+    50% {
+      box-shadow:
+        0 0 0 10px rgba(var(--cta-glow), 0),
+        0 18px 56px -20px rgba(var(--cta-glow), 0.95);
+    }
   }
 
   .btn-telegram {
@@ -188,7 +226,7 @@
   }
 
   .btn-stockity {
-    @apply lg:col-span-2 flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 lg:min-w-0 lg:flex-[1.15_1_0%] bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.015] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:rounded-[1.7rem] lg:py-3.5;
+    @apply relative isolate overflow-hidden lg:col-span-2 flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 lg:min-w-0 lg:flex-[1.15_1_0%] bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:rounded-[1.7rem] lg:py-3.5;
   }
 
   .hero-shell {
@@ -279,7 +317,7 @@
   }
 
   .hero-photo {
-    @apply relative z-10 mx-auto block h-[clamp(27.5rem,54svh,31rem)] w-auto max-w-none translate-x-0 translate-y-[clamp(2.8rem,7svh,5.7rem)] object-contain object-bottom drop-shadow-[0_34px_70px_rgba(31,123,255,0.54)] sm:h-[clamp(29rem,58svh,33rem)] sm:min-h-0 sm:translate-y-[clamp(1.2rem,4svh,4rem)] lg:h-[72svh] lg:min-h-[600px] lg:translate-y-7 xl:h-[74svh] xl:min-h-[650px] xl:translate-y-7;
+    @apply relative z-10 mx-auto block h-[clamp(27.5rem,54svh,31rem)] w-auto max-w-none translate-x-0 translate-y-[clamp(2.8rem,7svh,5.7rem)] object-contain object-bottom drop-shadow-[0_34px_70px_rgba(31,123,255,0.54)] sm:h-[clamp(29rem,58svh,33rem)] sm:min-h-0 sm:translate-y-[clamp(1.2rem,4svh,4rem)] lg:h-[clamp(400px,calc(100svh-19rem),630px)] lg:min-h-0 lg:translate-y-7 xl:h-[clamp(400px,calc(100svh-19rem),630px)] xl:min-h-0 xl:translate-y-7;
   }
 
   .hero-glow {
@@ -299,7 +337,7 @@
   }
 
   .hero-cta-icon-stockity {
-    @apply bg-[rgba(5,8,16,0.36)] text-cyan;
+    @apply bg-white text-[#0935ff] shadow-[0_6px_18px_-8px_rgba(2,4,10,0.85)];
   }
 
   .hero-cta-icon-telegram {
@@ -307,7 +345,7 @@
   }
 
   .hero-cta-icon-curso {
-    @apply bg-[rgba(255,184,0,0.16)] text-[#FFB800];
+    @apply bg-white text-[#B87900] shadow-[0_6px_18px_-8px_rgba(2,4,10,0.85)];
   }
 
   .btn-curso .hero-cta-icon,
