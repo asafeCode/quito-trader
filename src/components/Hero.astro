@@ -90,6 +90,34 @@ const t = messages.hero;
       </a>
 
       <a
+        href={messages.links.curso}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-whatsapp btn-curso group"
+        data-cta="curso"
+      >
+        <span class="hero-cta-icon hero-cta-icon-curso" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10L12 5 2 10l10 5 10-5z" />
+            <path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" />
+          </svg>
+        </span>
+        <span class="min-w-0 flex-1 leading-tight">
+          <span class="block whitespace-nowrap font-display text-[0.86rem] font-extrabold tracking-tight text-white min-[390px]:text-[0.9rem] sm:text-xl">
+            {t.cursoCta}
+          </span>
+          <span class="mt-1 block whitespace-nowrap text-[0.58rem] uppercase tracking-[0.12em] text-white/60 min-[390px]:text-[0.64rem] sm:text-sm">
+            {t.cursoCtaSub}
+          </span>
+        </span>
+        <span aria-hidden="true" class="hero-cta-arrow">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </span>
+      </a>
+
+      <a
         href={messages.links.linktree}
         target="_blank"
         rel="noopener noreferrer"

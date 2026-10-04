@@ -139,11 +139,11 @@
   }
 
   .btn-whatsapp {
-    @apply mx-auto inline-flex w-[82%] max-w-[18.6rem] items-center gap-3 rounded-[1.05rem] border border-line/80 bg-[rgba(5,8,16,0.72)] px-3.5 py-2 text-left text-ink shadow-[0_20px_52px_-34px_rgba(31,123,255,0.75)] backdrop-blur-md transition-all duration-300 hover:border-[#25D366]/70 hover:bg-[#25D366]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-3.5 sm:w-[82%] sm:max-w-[18.6rem] sm:rounded-[1.05rem] sm:px-3.5 sm:py-2 lg:flex-1 lg:w-full lg:max-w-none lg:rounded-[1.7rem] lg:px-5 lg:py-3.5;
+    @apply mx-auto inline-flex w-[82%] max-w-[18.6rem] items-center gap-3 rounded-[1.05rem] border border-line/80 bg-[rgba(5,8,16,0.72)] px-3.5 py-2 text-left text-ink shadow-[0_20px_52px_-34px_rgba(31,123,255,0.75)] backdrop-blur-md transition-all duration-300 hover:border-[#25D366]/70 hover:bg-[#25D366]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-3.5 sm:w-[82%] sm:max-w-[18.6rem] sm:rounded-[1.05rem] sm:px-3.5 sm:py-2 lg:mx-0 lg:flex-1 lg:w-full lg:max-w-none lg:rounded-[1.7rem] lg:px-5 lg:py-3.5;
   }
 
   .btn-stockity {
-    @apply flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.015] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:rounded-[1.7rem] lg:py-3.5;
+    @apply flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.015] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:col-span-2 lg:rounded-[1.7rem] lg:py-3.5;
   }
 
   .hero-shell {
@@ -189,7 +189,7 @@
   }
 
   .hero-cta-row {
-    @apply relative z-30 col-start-1 col-end-4 row-start-2 mx-auto flex w-full max-w-[46rem] flex-col gap-2.5 sm:gap-5 lg:-mt-8 lg:max-w-[58rem] lg:flex-row lg:items-stretch lg:gap-4 lg:px-2 xl:max-w-[62rem];
+    @apply relative z-30 col-start-1 col-end-4 row-start-2 mx-auto flex w-full max-w-[46rem] flex-col gap-2.5 sm:gap-5 lg:-mt-8 lg:max-w-[58rem] lg:grid lg:grid-cols-2 lg:items-stretch lg:gap-4 lg:px-2 xl:max-w-[62rem];
     margin-top: clamp(-2.25rem, -4.2svh, -0.8rem);
   }
 
@@ -259,6 +259,14 @@
 
   .hero-cta-icon-whatsapp {
     @apply bg-[rgba(37,211,102,0.16)] text-[#25D366];
+  }
+
+  .hero-cta-icon-curso {
+    @apply bg-[rgba(255,184,0,0.16)] text-[#FFB800];
+  }
+
+  .btn-whatsapp.btn-curso {
+    @apply hover:border-[#FFB800]/70 hover:bg-[#FFB800]/10 focus-visible:ring-[#FFB800];
   }
 
   .btn-whatsapp .hero-cta-icon {

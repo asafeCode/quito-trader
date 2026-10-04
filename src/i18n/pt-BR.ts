@@ -6,8 +6,11 @@ export const ptBR = {
   links: {
     stockity: "https://stockity.com/pt?a=e7423aaac917&t=0",
     linktree: "https://linktr.ee/aguavivaembo",
+    curso: "https://go.hotmart.com/J107853115G",
   },
   cta: {
+    cursoLabel: "Quero conhecer o curso",
+    shortCursoLabel: "Curso",
     primaryLabel: "Abrir conta na Stockity",
     primaryLabelLg: "Quero abrir conta na Stockity",
     secondaryLabel: "Conversar no WhatsApp",
@@ -63,6 +66,8 @@ export const ptBR = {
     primaryCtaSub: "ABRA SUA CONTA E FAÇA PARTE",
     secondaryCta: "FALAR NO WHATSAPP",
     secondaryCtaSub: "TIRE SUAS DÚVIDAS AGORA",
+    cursoCta: "CONHECER O CURSO",
+    cursoCtaSub: "APRENDA PRICE ACTION RAIZ",
     kpis: [
       { label: "Experiência", value: "+10", suffix: "anos" },
       { label: "Mercados", value: "5", suffix: "ativos" },
