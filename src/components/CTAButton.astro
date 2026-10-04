@@ -2,7 +2,7 @@
 import { messages } from "../i18n";
 
 export interface Props {
-  to?: "stockity" | "whatsapp" | "curso";
+  to?: "stockity" | "telegram" | "curso";
   href?: string;
   label?: string;
   short?: boolean;
@@ -23,8 +23,8 @@ const {
 
 const resolvedHref =
   href ??
-  (to === "whatsapp"
-    ? messages.links.linktree
+  (to === "telegram"
+    ? messages.links.telegram
     : to === "curso"
     ? messages.links.curso
     : messages.links.stockity);
@@ -35,7 +35,7 @@ const resolvedLabel =
     ? short
       ? messages.cta.shortCursoLabel
       : messages.cta.cursoLabel
-    : to === "whatsapp"
+    : to === "telegram"
     ? short
       ? messages.cta.shortSecondaryLabel
       : messages.cta.secondaryLabel
