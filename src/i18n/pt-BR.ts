@@ -5,7 +5,7 @@ export const ptBR = {
   },
   links: {
     stockity: "https://quitomembros.site/cadastro",
-    telegram: "https://quitomembros.site/grupo",
+    telegram: "https://t.me/+9IZ5lZzTy54wYjQx",
     curso: "https://go.hotmart.com/J107853115G",
   },
   cta: {
