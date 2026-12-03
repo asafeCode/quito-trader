@@ -4,8 +4,9 @@ export const ptBR = {
     tagline: "Price Action Raiz",
   },
   links: {
-    stockity: "https://quitomembros.site/cadastro",
+    stockity: "https://stockity.com/pt?a=e7423aaac917&t=0",
     telegram: "https://t.me/+9IZ5lZzTy54wYjQx",
+    whatsapp: "https://chat.whatsapp.com/FNgV17Fvff3L0AkGwzXKXU?mode=gi_t",
     curso: "https://go.hotmart.com/J107853115G",
   },
   cta: {
@@ -16,6 +17,8 @@ export const ptBR = {
     secondaryLabel: "Entrar no grupo do Telegram",
     shortPrimaryLabel: "Abrir conta",
     shortSecondaryLabel: "Telegram",
+    whatsappLabel: "Entrar no grupo do WhatsApp",
+    shortWhatsappLabel: "WhatsApp",
     microcopy: "100% gratuito · sem cartão · 1 minuto",
   },
   badges: {
@@ -66,6 +69,8 @@ export const ptBR = {
     primaryCtaSub: "ABRA SUA CONTA E FAÇA PARTE",
     secondaryCta: "ENTRAR NO TELEGRAM",
     secondaryCtaSub: "ENTRE NO GRUPO AGORA",
+    whatsappCta: "ENTRAR NO WHATSAPP",
+    whatsappCtaSub: "ENTRE NO GRUPO AGORA",
     cursoCta: "CONHECER O CURSO",
     cursoCtaSub: "APRENDA PRICE ACTION RAIZ",
     kpis: [
@@ -302,6 +307,7 @@ export const ptBR = {
     contactHeading: "Contato",
     links: {
       telegram: "Grupo no Telegram",
+      whatsapp: "Grupo no WhatsApp",
       stockity: "Corretora Stockity",
     },
     disclaimer:

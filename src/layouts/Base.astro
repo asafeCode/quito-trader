@@ -28,7 +28,7 @@ const jsonLd = [
     jobTitle: "Trader e Mentor",
     description: description,
     knowsAbout: ["Price Action", "Mini Índice", "Mini Dólar", "Forex", "Cripto"],
-    sameAs: [messages.links.telegram],
+    sameAs: [messages.links.telegram, messages.links.whatsapp],
   },
   {
     "@context": "https://schema.org",
@@ -318,6 +318,8 @@ const jsonLd = [
       track("click_cta", { cta: "stockity", label });
     } else if (href.includes("/grupo") || href.includes("t.me") || href.includes("telegram")) {
       track("click_cta", { cta: "telegram", label });
+    } else if (href.includes("chat.whatsapp.com") || href.includes("wa.me")) {
+      track("click_cta", { cta: "whatsapp", label });
     } else if (href.startsWith("#")) {
       track("click_nav", { target: href });
     }
