@@ -220,13 +220,53 @@
     }
   }
 
+  .btn-whatsapp {
+    @apply relative isolate mx-auto lg:mx-0 inline-flex w-full max-w-none items-center gap-3 overflow-hidden rounded-[1.05rem] border border-[#7BE8A6]/70 bg-gradient-to-r from-[#128C7E] via-[#1EBE5D] to-[#25D366] px-3.5 py-2 text-left text-white transition-all duration-300 hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-3.5 sm:w-full sm:max-w-none sm:rounded-[1.05rem] sm:px-4 sm:py-2.5 lg:w-full lg:min-w-0 lg:max-w-none lg:flex-[1_1_0%] lg:rounded-[1.7rem] lg:px-5 lg:py-3.5;
+    box-shadow:
+      0 0 0 1px rgba(123, 232, 166, 0.45),
+      0 18px 56px -20px rgba(37, 211, 102, 0.95);
+    animation: whatsapp-pulse 2.6s ease-in-out infinite;
+  }
+
+  .btn-whatsapp:hover {
+    box-shadow:
+      0 0 0 1px rgba(123, 232, 166, 0.7),
+      0 24px 70px -18px rgba(37, 211, 102, 1);
+  }
+
+  .btn-whatsapp::after {
+    content: "";
+    @apply pointer-events-none absolute inset-y-0 z-[1] w-1/3;
+    left: -40%;
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.42) 50%,
+      transparent 100%
+    );
+    animation: telegram-shine 3.8s ease-in-out infinite;
+  }
+
+  @keyframes whatsapp-pulse {
+    0%, 100% {
+      box-shadow:
+        0 0 0 0 rgba(37, 211, 102, 0.55),
+        0 18px 56px -20px rgba(37, 211, 102, 0.95);
+    }
+    50% {
+      box-shadow:
+        0 0 0 10px rgba(37, 211, 102, 0),
+        0 18px 56px -20px rgba(37, 211, 102, 0.95);
+    }
+  }
+
   @keyframes telegram-shine {
     0% { left: -40%; }
     55%, 100% { left: 125%; }
   }
 
   .btn-stockity {
-    @apply relative isolate overflow-hidden lg:col-span-2 flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 lg:min-w-0 lg:flex-[1.15_1_0%] bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:rounded-[1.7rem] lg:py-3.5;
+    @apply relative isolate overflow-hidden lg:col-span-3 flex w-full items-center gap-3 rounded-[1.25rem] border border-cyan/80 lg:min-w-0 lg:flex-[1.15_1_0%] bg-gradient-to-r from-[#0935ff] via-accent to-[#00a7ff] px-4 py-2.5 text-left text-white shadow-[0_0_0_1px_rgba(0,212,255,0.42),0_22px_70px_-18px_rgba(31,123,255,0.9)] transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_0_1px_rgba(0,212,255,0.65),0_28px_82px_-18px_rgba(31,123,255,1)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-bg min-[390px]:gap-4 min-[390px]:px-5 sm:rounded-[1.25rem] sm:px-5 sm:py-2.5 lg:rounded-[1.7rem] lg:py-3.5;
   }
 
   .hero-shell {
@@ -272,7 +312,7 @@
   }
 
   .hero-cta-row {
-    @apply relative z-30 col-start-1 col-end-4 row-start-2 mx-auto flex w-full max-w-[46rem] flex-col gap-2.5 sm:gap-5 lg:-mt-8 lg:max-w-[58rem] lg:grid lg:grid-cols-2 lg:items-stretch lg:gap-4 lg:px-2 xl:max-w-[62rem];
+    @apply relative z-30 col-start-1 col-end-4 row-start-2 mx-auto flex w-full max-w-[46rem] flex-col gap-2.5 sm:gap-5 lg:-mt-8 lg:max-w-[58rem] lg:grid lg:grid-cols-3 lg:items-stretch lg:gap-4 lg:px-2 xl:max-w-[62rem];
     margin-top: clamp(-2.25rem, -4.2svh, -0.8rem);
   }
 
@@ -344,12 +384,17 @@
     @apply bg-white text-[#1B87C9] shadow-[0_6px_18px_-8px_rgba(2,4,10,0.85)];
   }
 
+  .hero-cta-icon-whatsapp {
+    @apply bg-white text-[#128C7E] shadow-[0_6px_18px_-8px_rgba(2,4,10,0.85)];
+  }
+
   .hero-cta-icon-curso {
     @apply bg-white text-[#B87900] shadow-[0_6px_18px_-8px_rgba(2,4,10,0.85)];
   }
 
   .btn-curso .hero-cta-icon,
-  .btn-telegram .hero-cta-icon {
+  .btn-telegram .hero-cta-icon,
+  .btn-whatsapp .hero-cta-icon {
     @apply h-12 w-12 min-[390px]:h-[3.25rem] min-[390px]:w-[3.25rem] sm:h-[3.25rem] sm:w-[3.25rem] lg:h-14 lg:w-14;
   }
 
@@ -459,5 +504,28 @@
 
   .animate-scroll-cue {
     animation: scroll-cue 1.8s ease-in-out infinite;
+  }
+}
+
+/* Hero no desktop: Curso, Telegram e WhatsApp dividem a mesma linha, então ficam mais compactos */
+@media (min-width: 1024px) {
+  .hero-cta-row :is(.btn-curso, .btn-telegram, .btn-whatsapp) {
+    gap: 0.75rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .hero-cta-row :is(.btn-curso, .btn-telegram, .btn-whatsapp) .hero-cta-icon {
+    height: 3rem;
+    width: 3rem;
+  }
+  .hero-cta-row :is(.btn-curso, .btn-telegram, .btn-whatsapp) .leading-tight > span:first-child {
+    font-size: 1rem;
+  }
+  .hero-cta-row :is(.btn-curso, .btn-telegram, .btn-whatsapp) .leading-tight > span:last-child {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+  }
+  .hero-cta-row :is(.btn-curso, .btn-telegram, .btn-whatsapp) .hero-cta-arrow {
+    display: none;
   }
 }
