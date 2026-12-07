@@ -6,7 +6,7 @@ export const ptBR = {
   links: {
     stockity: "https://stockity.com/pt?a=e7423aaac917&t=0",
     telegram: "https://t.me/+9IZ5lZzTy54wYjQx",
-    whatsapp: "https://chat.whatsapp.com/FNgV17Fvff3L0AkGwzXKXU?mode=gi_t",
+    whatsapp: "https://chat.whatsapp.com/Iqsxboh9h6sLtO7VtiRjyD?s=sw&p=i&iam=2",
     curso: "https://go.hotmart.com/J107853115G",
   },
   cta: {
